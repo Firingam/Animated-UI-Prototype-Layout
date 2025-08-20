@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Animated-UI-Prototype Layout</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+
+<body>
+<aside class="lateral" aria-label="Lateral navigation">
+    <nav class="dock" id="dock" aria-label="Quick Nav">
+        <button class="knob" id="dockToggle" aria-expanded="false" aria-controls="dockMenu" title="Open menu"></button>
+
+        <!-- Logo placed under knob -->
+        <a href="#intro" class="dock-logo" title="Back to top">
+            <img src="assets/icons/8B02_RCSB.ico" alt="Logo" />
+        </a>
+
+        <div id="dockMenu" class="menu" role="menu" aria-hidden="true">
+            <a href="#intro" role="menuitem"><span class="icon"></span><span class="label">Introduction</span></a>
+            <a href="#projects" role="menuitem"><span class="icon"></span><span class="label">Projects</span></a>
+            <a href="#blog" role="menuitem"><span class="icon"></span><span class="label">Blog Articles</span></a>
+            <a href="#team" role="menuitem"><span class="icon"></span><span class="label">Team</span></a>
+            <a href="#contact" role="menuitem"><span class="icon"></span><span class="label">Contact</span></a>
+            <a href="#testimonials" role="menuitem"><span class="icon"></span><span class="label">Testimonials</span></a>
+            <a href="#features" role="menuitem"><span class="icon"></span><span class="label">Features</span></a>
+        </div>
+    </nav>
+</aside>
+
+<header>
+    <div class="container" style="position:relative">
+        <h1 style="margin:0">Animated-UI-Prototype Layout</h1>
+        <p style="margin:.25rem 0 8px;color:#cbd5e1; text-align:justify">
+            This project demonstrates a modern, dynamic website layout. As visitors scroll, each section animates smoothly into view, creating an engaging browsing experience.
+            The navigation bar features an interactive design that expands on hover, offering a clean and intuitive way to explore the site. Click on the
+            buttons to be redirected to the desired section. The logo derives from 8B02 protein structure
+            from the <a href="https://www.rcsb.org/structure/8B02">RCSB</a> database.
+        </p>
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    </div>
+</header>
+
+<main class="container" style="padding-bottom:64px;">
+    <div class="grid" style="padding-top:150px">
+        <!-- By default, directions alternate L/R. You can force any direction with data-anim. -->
+        <section id="intro" class="demo reveal" data-anim="slide-left"><h2>Introduction</h2>
+            <p>Hover the left circle. When expanded, the menu grows to fit more items and widens to fit labels. Scroll to see the new scroll-up button appear.</p>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+
+        <section id="projects" class="demo reveal" data-anim="slide-right"><h2>Projects</h2>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+
+        <section id="blog" class="demo reveal" data-anim="slide-left"><h2>Blog Articles</h2>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+
+        <section id="team" class="demo reveal" data-anim="slide-right"><h2>Team</h2>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+
+        <section id="contact" class="demo reveal" data-anim="slide-up" style="--aos-delay:100ms"><h2>Contact</h2>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+
+        <section id="testimonials" class="demo reveal" data-anim="slide-up" style="--aos-delay:100ms"><h2>Testimonials</h2>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+
+        <section id="features" class="demo reveal" data-anim="slide-up" style="--aos-delay:100ms"><h2>Features</h2>
+            <div class="spacer"></div><div class="spacer"></div>
+        </section>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>Interested in working together?</p>
+        <a href="https://www.fiverr.com/firingam" target="_blank" rel="noopener">
+            Hire me on Fiverr
+        </a>
+        <p class="copy">© 2025 Animated-UI-Prototype Layout</p>
+    </div>
+</footer>
+<script src="js/scripts.js" defer></script>
+</body>
+</html>
